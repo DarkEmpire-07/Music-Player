@@ -1,0 +1,22 @@
+/* Width of scrollbar */
+::-webkit-scrollbar {
+  width: 5px;
+  
+}
+
+/* Track (background) */
+::-webkit-scrollbar-track {
+  background: #000000;
+}
+
+/* Thumb (scroll handle) */
+::-webkit-scrollbar-thumb {
+  background: #888;
+  border-radius: 10px;
+  
+}
+
+/* Hover effect */
+::-webkit-scrollbar-thumb:hover {
+  background: #555;
+}

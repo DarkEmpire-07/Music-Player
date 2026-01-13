@@ -1,0 +1,249 @@
+
+
+@media screen and (max-width:1300px)
+
+{
+    .footer ul {
+    display: flex;
+    gap: 15px;
+    align-items: center;
+    justify-content: space-evenly;
+
+
+
+}
+
+.right {
+    margin: 4px;
+    margin-top: 10px;
+    width: 73vw;
+    height: 90vh;
+    background-color: rgb(29, 29, 29);
+    border-radius: 5px;
+}
+
+.controll-area {
+width: 72vw;
+}
+
+.playbar {
+    width: 70vw;
+
+
+}
+
+    
+}
+
+@media screen and (max-width:1001px){
+
+
+    .right{
+        width: 100vw;
+    }
+
+    .right .menu{
+        display: block;
+    }
+
+    .Spotifyplaylist .cards {
+   width: 100%;
+    margin: 10px;
+}
+
+    .cards .card {
+   width: 98%;
+    margin: 10px;
+    margin-left: auto;
+    font-size: larger;
+    padding-bottom: 20px;
+}
+
+
+.img {
+
+    padding: 15px 10px 5px 10px;
+    position: relative;
+    margin-bottom: 10px;
+  
+
+   
+
+}
+
+
+.card img { 
+
+    width: 100%;
+    object-fit: contain;
+    height: 70%;
+ }
+
+
+.info1 h3{
+    font-size:larger ;
+}
+
+.info1 p{
+    font-size: 16px;
+}
+
+    .left{
+
+        position: absolute;
+        z-index: 1;
+        width: 98vw;
+        margin: 5px;
+        height: 100vh;
+        left: -100%;
+        position: fixed;
+        top: 0px;
+        
+    }
+
+    .left .logo i{
+        display: block;
+    }
+
+    .left .logo img{
+        width: 100px;
+    }
+
+    .controll-area {
+    display: flex;
+    flex-direction: column;
+    width: 97vw;
+    position: absolute;
+
+}
+
+.playbar {
+    width: 87vw;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 25px;
+    margin: 5px;
+
+
+}
+
+.info2 {
+    width: 70vw;
+    height: 7vh;
+    text-align: center;
+    margin-top: 10px;
+}
+
+.info3 {
+
+    width: 70vw;
+    height: 3vh;
+    text-align: center;
+
+}
+
+.controll {
+    display: flex;
+    gap: 14px;
+    width: 10vw;
+    margin: 0px 5px;
+    justify-content: center;
+
+}
+
+.seeekbar {
+    padding: 4px;
+    margin-bottom:10px;
+}
+
+.timeval{
+    display: flex;
+    flex-direction: column;
+    justify-content: end;
+    align-items: center;
+    gap: 10px;
+   
+
+    
+    
+}
+
+.timevol{
+    display: flex;
+    flex-direction: column;
+    justify-content: end;
+    align-items: center;
+
+}
+
+
+}
+
+
+@media screen and (max-width:850px){
+    .cards .card {
+    margin: 10px;
+    position: relative;
+
+}
+
+.info1 h3{
+    font-size:36px ;
+}
+
+.info1 p{
+    font-size: 25px;
+}
+
+}
+
+@media screen and (max-width:376px){
+
+
+
+.info1 h3{
+    font-size:larger ;
+}
+
+.info1 p{
+    font-size: 16px;
+}
+
+
+
+}
+
+
+@media screen and (max-width:310px){
+
+
+.button2 {
+    margin-right: 30px;
+
+}
+
+.button2 button {
+    margin: 3px;
+    font-size: 0.4rem;
+    height:13px;
+    padding: 0px 2px;
+}
+.button0 {
+    gap: 5px;
+}
+
+
+.logo i {
+    margin: 10px 2px;
+  
+}
+
+
+}
+
+
+
+
+
